@@ -24,3 +24,7 @@ To analyze ecommerce sales data, identify business trends, evaluate sales perfor
 
 ## Author
 Musik Alam
+
+## Dashboard Preview
+
+![Ecommerce Sales Dashboard](dashboard.png)
